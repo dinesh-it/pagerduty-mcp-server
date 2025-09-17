@@ -1,0 +1,28 @@
+{
+  "name": "pagerduty-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for PagerDuty integration",
+  "type": "module",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "tsc --watch",
+    "clean": "rm -rf build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "axios": "^1.6.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["mcp", "pagerduty", "server", "model-context-protocol"],
+  "author": "Your Name",
+  "license": "MIT"
+}

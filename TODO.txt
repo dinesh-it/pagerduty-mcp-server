@@ -1,0 +1,8 @@
+Lets create a Pagerduty MCP server whith following features
+1. List services
+2. List incidents with limit and search feature for the fields like Asignee, status, priority, service, lastest etc
+3. Create new incident
+4. Close incident
+5. List on call schedules for a service
+6. Update incident priority, escalate, add responders etc
+7. Take pd API key/token, URL from ENV
